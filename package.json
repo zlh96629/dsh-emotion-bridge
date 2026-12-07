@@ -1,6 +1,6 @@
 {
   "name": "dsh-emotion-bridge",
-  "version": "0.1.0",
+  "version": "0.1.2",
   "description": "Gives an agent a sense of what it wants to do right now: nine emotion dimensions are scored and one action is handed to the host, which decides how to perform it.",
   "type": "module",
   "main": "./index.js",

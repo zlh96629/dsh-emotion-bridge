@@ -20,6 +20,9 @@ import { createBridge } from './lib/bridge.mjs';
 import { createBuiltinBookSource } from './lib/books.mjs';
 
 export const name = 'emotion-bridge';
+
+/** 版本号，跟 package.json 保持一致。别人可以用它做兼容判断。 */
+export const VERSION = '0.1.2';
 export const inject = [];
 
 /** 模块作用域里的单例。apply 时建出来，host 用 getBridge() 取。 */
