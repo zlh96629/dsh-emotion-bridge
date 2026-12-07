@@ -1,0 +1,4 @@
+- insert:
+    - id: emotion-bridge
+      name: dsh-emotion-bridge
+      config: {}

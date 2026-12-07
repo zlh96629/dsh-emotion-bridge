@@ -1,0 +1,53 @@
+{
+  "name": "dsh-emotion-bridge",
+  "version": "0.1.0",
+  "description": "Gives an agent a sense of what it wants to do right now: nine emotion dimensions are scored and one action is handed to the host, which decides how to perform it.",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./lib": "./lib/index.mjs",
+    "./contract": "./lib/contract.mjs",
+    "./score": "./lib/score.mjs",
+    "./books": "./lib/books.mjs",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "files": [
+    "index.js",
+    "lib/",
+    "locale/*.json",
+    "cordis.patch.yml",
+    "icon.svg",
+    "docs/",
+    "examples/",
+    "README.md"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "emotion",
+    "agent",
+    "proactive"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "peerDependencies": {
+    "dsh-emotion-state": "*"
+  },
+  "peerDependenciesMeta": {
+    "dsh-emotion-state": {
+      "optional": true
+    }
+  },
+  "scripts": {
+    "simulate": "node examples/simulate.mjs"
+  }
+}

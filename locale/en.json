@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Emotion bridge",
+    "description": "Gives an agent a sense of what it wants to do right now: nine emotion dimensions are scored and one action is handed to the host, which decides how to perform it. Works with dsh-emotion-state for real emotion-driven behaviour; with no actions registered it only outputs text. No network, no built-in timer, no emotion storage."
+  }
+}

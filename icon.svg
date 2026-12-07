@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Emotion bridge icon">
+  <rect width="128" height="128" rx="28" fill="#1b2432"/>
+  <!-- 桥面 -->
+  <path d="M16 78 L112 78" stroke="#5ac8e8" stroke-width="5" stroke-linecap="round"/>
+  <!-- 拱 -->
+  <path d="M26 78 C46 40, 82 40, 102 78" fill="none" stroke="#5ac8e8" stroke-width="5" stroke-linecap="round"/>
+  <!-- 栏杆竖线 -->
+  <path d="M40 78 L40 66 M64 78 L64 58 M88 78 L88 66" stroke="#8b9bb4" stroke-width="4" stroke-linecap="round"/>
+  <!-- 情绪点：三个高度，表示高低起伏 -->
+  <circle cx="40" cy="56" r="7" fill="#f5b942"/>
+  <circle cx="64" cy="44" r="8" fill="#e8604c"/>
+  <circle cx="88" cy="56" r="7" fill="#7ad0a0"/>
+  <!-- 水面 -->
+  <path d="M20 96 C34 90, 46 102, 60 96 C74 90, 86 102, 100 96" fill="none" stroke="#3a4a63" stroke-width="4" stroke-linecap="round"/>
+</svg>
